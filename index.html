@@ -1535,5 +1535,18 @@ document.addEventListener('DOMContentLoaded', function () {
  document.addEventListener("click",function(){[80,400,800].forEach(function(t){setTimeout(enviar,t)})},true);
 })();
 </script>
+
+<script>
+/* rede de seguranca: se o observador de rolagem nao disparar (acontece dentro de iframe),
+   o conteudo aparece assim mesmo. Nunca deixa secao invisivel. */
+(function(){
+ function revelar(){
+   document.querySelectorAll('.reveal, .s-tag-anim').forEach(function(el){ el.classList.add('visible'); });
+   document.querySelectorAll('.trust-pop').forEach(function(el){ el.style.opacity='1'; });
+ }
+ [1200, 2500, 4000].forEach(function(t){ setTimeout(revelar, t); });
+ window.addEventListener('load', function(){ setTimeout(revelar, 800); });
+})();
+</script>
 </body>
 </html>
