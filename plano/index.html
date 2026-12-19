@@ -1,0 +1,571 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Edifica | Monte o plano de manutenção do seu prédio</title>
+<script src="./support.js"></script>
+<script src="./lead.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&amp;family=Sora:wght@600;700&amp;display=swap">
+<style>
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{margin:0;background:#fff}
+a{color:#9A4506}a:hover{color:#1A1A1A}
+a:focus-visible,button:focus-visible,summary:focus-visible,select:focus-visible{outline:3px solid #1A1A1A;outline-offset:3px}
+summary{cursor:pointer;list-style:none}summary::-webkit-details-marker{display:none}
+details[open] .mais{transform:rotate(45deg)}
+@keyframes chega{from{opacity:0;transform:translateY(-26px)}to{opacity:1;transform:none}}
+.aviso{animation:chega .6s ease-out both}.aviso.dois{animation-delay:.7s}
+@media(max-width:860px){
+.menu{display:none!important}
+.dash-menu{display:none!important}
+.prox{flex-wrap:wrap;gap:2px 14px!important}.prox>span:first-child{width:100%!important}
+section:not(.heroi){padding-top:64px!important;padding-bottom:64px!important}
+}
+@media(min-width:861px){.rotina{position:sticky;top:20px}}
+input:focus-visible{outline:3px solid #F5821F;outline-offset:2px}
+@media(prefers-reduced-motion:reduce){.aviso{animation:none!important}}
+.caixa-funil{container-type:inline-size}
+@container (max-width:780px){.funil{grid-template-columns:repeat(2,minmax(0,1fr))!important}}
+@container (max-width:930px){.c1{display:none}}
+@container (max-width:660px){.c2{display:none}}
+@container (max-width:500px){.plan,.plan tbody{display:block}.plan thead{display:none}
+.plan tr{display:flex;flex-wrap:wrap;align-items:center;gap:2px 12px;padding:10px 14px;border-top:1px solid #E4E7E9}
+.plan td{border:0!important;padding:0!important}.plan .c0{flex:1 1 45%}.plan .c1,.plan .c2{display:none}
+.plan .c4{flex:1 1 45%;text-align:left!important}.plan .c4::before{content:"Estimado "}.plan .c3::before{content:"Real ";font-weight:400;color:#41484D}}
+@media(max-width:1040px){.menu .some{display:none!important}}
+@media(max-width:600px){
+.so-largo{display:none!important}.so-celular{display:grid!important}
+.miolo{padding:12px!important}
+.funil{grid-template-columns:minmax(0,1fr)!important}
+.etapa{flex-direction:row!important;flex-wrap:wrap;align-items:center!important;gap:2px 12px!important;padding:12px 14px!important}
+.etapa>span:first-child{flex:1 1 130px;min-width:0;font-weight:700}.etapa>strong{font-size:26px!important}.etapa>.frase{width:100%}.etapa>span:nth-child(3){order:3}.etapa>.frase{order:4}
+}
+</style>
+</helmet>
+<div id="pagina" style="position: relative; font-family: 'DM Sans', system-ui, sans-serif; font-size: 17px; line-height: 1.55; color: #1A1A1A; background: #fff; overflow-x: clip">
+
+<header style="background: #fff; padding: 14px max(5vw, 22px)">
+<div style="max-width: 1200px; margin: 0 auto; display: flex; align-items: center; justify-content: space-between; gap: 20px">
+<img src="c0cc118a.png" alt="Edifica" style="height: 44px; width: auto">
+<nav class="menu" aria-label="Seções" style="display: flex; align-items: center; gap: clamp(14px, 2vw, 28px); font-weight: 500; font-size: 16px">
+<a href="#plano" style="color: #1A1A1A; text-decoration: none">Plano de manutenção</a>
+<a href="#avisos" style="color: #1A1A1A; text-decoration: none">Avisos</a>
+<a href="#relatorios" style="color: #1A1A1A; text-decoration: none">Relatórios</a>
+<a href="#foto" style="color: #1A1A1A; text-decoration: none">Leitura por foto</a>
+<a class="some" href="#duvidas" style="color: #1A1A1A; text-decoration: none">Dúvidas</a>
+<a href="{{ waEdifica }}" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; gap: 10px; min-height: 44px; padding: 0 20px 0 14px; border: 1px solid #1A1A1A; border-radius: 999px; color: #1A1A1A; text-decoration: none; font-weight: 700"><img src="whatsapp.svg" alt="" style="width: 26px; height: 26px">Falar no WhatsApp</a>
+</nav>
+</div>
+</header>
+
+<main>
+<section class="heroi" style="background: #ECEEEF; padding: 64px max(5vw, 22px)">
+<div style="max-width: 1200px; margin: 0 auto; display: flex; flex-wrap: wrap; align-items: center; gap: 44px 56px">
+<div style="flex: 1 1 min(100%, 360px); min-width: 0; display: flex; flex-direction: column; align-items: flex-start; gap: 24px">
+<h1 style="margin: 0; font-family: Sora, 'DM Sans', sans-serif; font-weight: 700; font-size: clamp(34px, 3.700vw, 48px); line-height: 1.1; letter-spacing: -0.02em; text-wrap: balance">A manutenção certa, no dia certo, com quem vai fazer.</h1>
+<p style="margin: 0; font-size: 19px; color: #41484D">O Edifica indica as manutenções do seu prédio, avisa o gestor e a equipe e ainda lê água, gás e energia por foto.</p>
+<a href="#plano" style="display: inline-flex; align-items: center; min-height: 58px; box-sizing: border-box; padding: 12px 30px; line-height: 1.3; border-radius: 999px; background: #F5821F; color: #1A1A1A; text-decoration: none; font-weight: 700; font-size: 18px">Montar o meu plano</a>
+<p style="margin: 0; font-size: 16px; color: #50585E">Teste por 30 dias na sua edificação</p>
+</div>
+<img class="so-largo" src="fe427a41.jpg" alt="Gestora com tablet ao lado do calendário de manutenções do Edifica, no computador e no celular" style="flex: 1.75 1 min(100%, 520px); min-width: 0; width: 100%; height: auto; display: block; border-radius: 24px">
+<div class="so-celular" style="display: none; width: 100%; max-width: 440px; margin: 0 auto; grid-template-columns: minmax(0, 1fr)">
+<img src="05a2e3cf.jpg" alt="Gestora com tablet" style="grid-area: 1 / 1; justify-self: end; align-self: start; display: block; width: 69%; height: auto; border-radius: 24px">
+<div role="group" aria-label="Calendário do Edifica no celular" style="grid-area: 1 / 1; justify-self: start; align-self: end; width: 57%; box-sizing: border-box; margin-top: 84px; padding: 7px; border-radius: 32px; background: #0E1012; box-shadow: 0 18px 36px rgba(26,26,26,.28)">
+<div style="background: #fff; border-radius: 26px; padding: 18px 11px 14px; font-size: 13px; line-height: 1.3">
+<p style="margin: 0; text-align: center; font-weight: 700; font-size: 15px">Dezembro de 2026</p>
+<div style="margin: 10px 0 12px; display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 2px 0; text-align: center">
+<sc-for list="{{ dias }}" as="d" hint-placeholder-count="42"><span style="display: flex; align-items: center; justify-content: center; min-height: 23px; border-radius: 999px; background: {{ d.fundo }}; color: {{ d.cor }}; font-weight: {{ d.peso }}">{{ d.n }}</span></sc-for>
+</div>
+<p style="margin: 0 0 8px; font-weight: 700">Atividades do dia</p>
+<p style="margin: 0 0 6px; background: #FFF4D9; border-radius: 8px; padding: 7px 9px"><strong>Gerador</strong><br>Teste em carga</p>
+<p style="margin: 0; background: #E8F1FF; border-radius: 8px; padding: 7px 9px"><strong>Extintores</strong><br>Inspeção</p>
+</div>
+</div>
+<div style="grid-area: 1 / 1; justify-self: end; align-self: end; width: 39%; box-sizing: border-box; background: #F5821F; color: #1A1A1A; border-radius: 18px; padding: 14px; font-size: 15px; line-height: 1.35"><strong style="display: block; font-size: 26px; line-height: 1.1">2</strong>atividades para hoje</div>
+</div>
+</div>
+</section>
+
+<section id="plano" style="background: #fff; padding: 96px max(5vw, 22px)">
+<div style="max-width: 1200px; margin: 0 auto; display: flex; flex-direction: column; gap: 36px">
+<div style="max-width: 780px; display: flex; flex-direction: column; gap: 16px">
+<h2 style="margin: 0; font-family: Sora, sans-serif; font-weight: 700; font-size: clamp(30px, 3.4vw, 44px); line-height: 1.12; letter-spacing: -0.02em; text-wrap: balance">O Edifica indica. Você marca o que cabe na sua rotina.</h2>
+<p style="margin: 0; font-size: 19px; color: #41484D">Você não precisa saber de cor o que a norma pede. Marque o que o seu prédio tem e receba a lista recomendada, com a periodicidade indicada. Experimente aqui.</p>
+</div>
+
+<div style="display: flex; flex-direction: column; gap: 12px">
+<p style="margin: 0; font-weight: 700">O que o seu prédio tem?</p>
+<div style="display: flex; flex-wrap: wrap; gap: 10px">
+<sc-for list="{{ itensPredio }}" as="p" hint-placeholder-count="5">
+<button type="button" onClick="{{ p.alternar }}" aria-pressed="{{ p.ligado }}" style="min-height: 46px; padding: 8px 18px; border-radius: 999px; border: 2px solid {{ p.borda }}; background: {{ p.fundo }}; color: {{ p.cor }}; font: 700 16px/1.2 'DM Sans', sans-serif; cursor: pointer">{{ p.nome }}</button>
+</sc-for>
+</div>
+</div>
+
+<div style="display: flex; flex-wrap: wrap; gap: 28px; align-items: flex-start">
+<div style="flex: 1.6 1 min(100%, 440px); min-width: 0; border: 1px solid #D6DADD; border-radius: 22px; overflow: hidden">
+<div style="padding: 18px 22px; background: #FDEBDB; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 16px"><strong>Manutenções indicadas para você</strong><span>{{ totalIndicadas }}</span></div>
+<sc-for list="{{ lista }}" as="m" hint-placeholder-count="10">
+<div style="padding: 12px 18px 12px 12px; border-top: 1px solid #E4E7E9; background: {{ m.fundo }}">
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px">
+<button type="button" role="checkbox" aria-checked="{{ m.marcada }}" onClick="{{ m.alternar }}" style="flex: 1 1 240px; min-width: 0; min-height: 52px; display: flex; align-items: center; gap: 14px; padding: 4px 6px; border: 0; background: transparent; color: #1A1A1A; text-align: left; font: 400 17px/1.35 'DM Sans', sans-serif; cursor: pointer">
+<span aria-hidden="true" style="flex: none; width: 28px; height: 28px; border-radius: 8px; box-sizing: border-box; border: 2px solid {{ m.bordaCaixa }}; background: {{ m.caixa }}; display: flex; align-items: center; justify-content: center"><svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="{{ m.visto }}" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M3.500 9.500l3.800 3.800L14.500 5"></path></svg></span>
+<span style="min-width: 0"><span style="display: block; font-weight: 700">{{ m.nome }}</span><span style="display: inline-block; margin: 5px 0 2px; padding: 3px 11px; border-radius: 999px; background: {{ m.catFundo }}; color: {{ m.catCor }}; font-size: 15px; font-weight: 700; line-height: 1.35">{{ m.sistema }}</span></span>
+</button>
+<select value="{{ m.freq }}" onChange="{{ m.mudar }}" aria-label="{{ m.rotulo }}" style="flex: none; min-height: 44px; margin-left: 48px; padding: 0 10px; border: 1px solid #AEB5BA; border-radius: 10px; background: #fff; color: #1A1A1A; font: 500 16px/1.2 'DM Sans', sans-serif">
+<option value="Diária">Diária</option><option value="Semanal">Semanal</option><option value="Quinzenal">Quinzenal</option><option value="Mensal">Mensal</option><option value="Bimestral">Bimestral</option><option value="Trimestral">Trimestral</option><option value="Semestral">Semestral</option><option value="Anual">Anual</option><option value="Trienal">Trienal</option><option value="Quinquenal">Quinquenal</option>
+</select>
+</div>
+<div style="margin-left: 48px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px; padding-top: 4px">
+<p style="margin: 0; flex: 1 1 230px; min-width: 0; font-size: 15px; line-height: 1.45; color: {{ m.corNota }}">{{ m.nota }}</p>
+<sc-if value="{{ m.propria }}" hint-placeholder-val="{{ false }}"><button type="button" onClick="{{ m.remover }}" style="flex: 0 1 auto; max-width: 100%; min-height: 44px; padding: 8px 14px; border: 1px solid #C77A3C; border-radius: 22px; background: #fff; color: #8A3D05; font: 700 15px/1.25 'DM Sans', sans-serif; cursor: pointer">Remover</button></sc-if>
+</div>
+</div>
+</sc-for>
+<div style="border-top: 1px solid #E4E7E9; background: #F6F7F8">
+<button type="button" onClick="{{ abrirCriar }}" aria-expanded="{{ criarAberto }}" style="width: 100%; min-height: 72px; box-sizing: border-box; display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 14px 22px; border: 0; background: transparent; color: #1A1A1A; text-align: left; font: 400 16px/1.4 'DM Sans', sans-serif; cursor: pointer"><span style="min-width: 0"><strong style="display: block; font-size: 17px">Crie uma atividade da sua equipe</strong><span style="color: #50585E">Para o que só existe na rotina do seu prédio.</span></span><span aria-hidden="true" style="flex: none; width: 36px; height: 36px; border-radius: 50%; background: #F5821F; display: flex; align-items: center; justify-content: center"><svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="#1A1A1A" stroke-width="2.500" stroke-linecap="round"><path d="{{ iconeCriar }}"></path></svg></span></button>
+<sc-if value="{{ criar }}" hint-placeholder-val="{{ false }}">
+<form onSubmit="{{ adicionar }}" style="margin: 0; padding: 4px 22px 22px; display: flex; flex-direction: column; gap: 14px">
+<div style="display: flex; flex-wrap: wrap; gap: 10px">
+<input id="nova-atividade" type="text" maxlength="60" value="{{ novoNome }}" onChange="{{ digitar }}" aria-label="Nome da atividade" placeholder="Ex.: conferir o salão após eventos" style="flex: 1 1 230px; min-width: 0; min-height: 48px; box-sizing: border-box; padding: 0 14px; border: 1px solid #AEB5BA; border-radius: 10px; background: #fff; color: #1A1A1A; font: 400 16px/1.2 'DM Sans', sans-serif">
+<select id="nova-periodicidade" value="{{ novoFreq }}" onChange="{{ escolherFreq }}" aria-label="Periodicidade da nova atividade" style="flex: none; min-height: 48px; padding: 0 10px; border: 1px solid #AEB5BA; border-radius: 10px; background: #fff; color: #1A1A1A; font: 500 16px/1.2 'DM Sans', sans-serif">
+<option value="Diária">Diária</option><option value="Semanal">Semanal</option><option value="Quinzenal">Quinzenal</option><option value="Mensal">Mensal</option><option value="Bimestral">Bimestral</option><option value="Trimestral">Trimestral</option><option value="Semestral">Semestral</option><option value="Anual">Anual</option>
+</select>
+<button type="submit" style="flex: none; min-height: 48px; padding: 0 22px; border: 0; border-radius: 999px; background: #1A1A1A; color: #fff; font: 700 16px/1.2 'DM Sans', sans-serif; cursor: pointer">Adicionar</button>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 8px">
+<sc-for list="{{ sugestoes }}" as="s" hint-placeholder-count="4">
+<button type="button" onClick="{{ s.usar }}" style="min-height: 44px; padding: 8px 16px; border: 1px dashed #7C858B; border-radius: 22px; background: #fff; color: #1A1A1A; font: 500 15px/1.2 'DM Sans', sans-serif; text-align: left; cursor: pointer">+ {{ s.nome }}</button>
+</sc-for>
+</div>
+</form>
+</sc-if>
+</div>
+</div>
+
+<div class="rotina" aria-live="polite" style="flex: 1 1 min(100%, 320px); min-width: 0; box-sizing: border-box; background: #1A1A1A; color: #fff; border-radius: 22px; padding: 30px; display: flex; flex-direction: column; gap: 20px">
+<h3 style="margin: 0; font-family: Sora, sans-serif; font-weight: 700; font-size: 26px; line-height: 1.2">A sua rotina</h3>
+<p style="margin: 0; color: #D6D6D6">{{ resumo }}</p>
+<sc-for list="{{ rotina }}" as="g" hint-placeholder-count="4">
+<div style="border-top: 1px solid #4A4A4A; padding-top: 14px"><p style="margin: 0 0 4px; font-weight: 700; color: #FFA45C">{{ g.quando }}</p><p style="margin: 0; font-size: 16px; line-height: 1.5">{{ g.itens }}</p></div>
+</sc-for>
+<a href="{{ waPlano }}" target="_blank" rel="noopener" style="display: flex; align-items: center; justify-content: center; gap: 10px; min-height: 58px; box-sizing: border-box; padding: 12px 18px; line-height: 1.3; border-radius: 999px; background: #F5821F; color: #1A1A1A; text-decoration: none; text-align: center; font-weight: 700; font-size: 17px">Enviar o meu plano</a>
+<p style="margin: 0; font-size: 15px; color: #C9C9C9">{{ notaEnvio }}</p>
+</div>
+</div>
+<p style="margin: 0; font-size: 15px; color: #50585E; max-width: 860px">Amostra do plano de manutenção do Edifica. Você pode mudar qualquer periodicidade. Nos itens de segurança, confira com o responsável técnico antes de aumentar o intervalo.</p>
+</div>
+</section>
+
+<section id="avisos" style="background: #F5821F; padding: 96px max(5vw, 22px)">
+<div style="max-width: 1200px; margin: 0 auto; display: flex; flex-wrap: wrap; align-items: center; gap: 56px">
+<div style="flex: 1 1 min(100%, 340px); min-width: 0; display: flex; flex-direction: column; gap: 24px">
+<h2 style="margin: 0; font-family: Sora, sans-serif; font-weight: 700; font-size: clamp(30px, 3.4vw, 44px); line-height: 1.12; letter-spacing: -0.02em; text-wrap: balance">O aviso chega para o gestor e para quem executa.</h2>
+<p style="margin: 0; font-size: 19px">Ninguém precisa lembrar de abrir o sistema. O Edifica avisa antes do vencimento e avisa de novo se atrasar.</p>
+<div style="display: flex; flex-direction: column; gap: 14px">
+<div style="display: flex; align-items: center; gap: 16px; background: #fff; border-radius: 18px; padding: 16px 18px"><img src="whatsapp.svg" alt="WhatsApp" style="flex: none; width: 52px; height: 52px"><p style="margin: 0"><strong>No WhatsApp</strong><br>Data limite, sistema, ação e equipamento, com o link para os detalhes.</p></div>
+<div style="display: flex; align-items: center; gap: 16px; background: #fff; border-radius: 18px; padding: 16px 18px"><img src="9096540c.png" alt="Aplicativo Edifica" style="flex: none; width: 52px; height: 52px; box-sizing: border-box; border-radius: 13px; border: 1px solid #D6DADD"><p style="margin: 0"><strong>No aplicativo</strong><br>Notificação na tela do celular, mesmo com o app fechado.</p></div>
+</div>
+</div>
+
+<div style="flex: 1.8 1 min(100%, 560px); min-width: 0; display: flex; flex-wrap: wrap; justify-content: center; align-items: stretch; gap: 44px 32px">
+<figure style="margin: 0; flex: 1 1 250px; max-width: 316px; min-width: 0; display: flex; flex-direction: column; gap: 18px">
+<div style="flex: 1; box-sizing: border-box; min-height: 600px; padding: 9px; border-radius: 46px; background: #0E1012; box-shadow: 0 0 0 2px #4A4F53, 0 26px 50px rgba(70,30,0,.35); display: flex; flex-direction: column">
+<div style="position: relative; flex: 1; border-radius: 37px; overflow: hidden; background: #22364A; color: #fff; display: flex; flex-direction: column">
+<svg aria-hidden="true" viewBox="0 0 288 580" preserveAspectRatio="xMidYMax slice" style="position: absolute; inset: 0; width: 100%; height: 100%"><rect width="288" height="580" fill="#22364A"></rect><circle cx="214" cy="392" r="58" fill="#F5A054"></circle><path d="M0 408h46v-54h52v84h40v-112h62v92h34v-46h54v208H0z" fill="#31506A"></path><path d="M0 470h34v-60h66v60h30v-150h84v172h30v-58h44v146H0z" fill="#172735"></path><path d="M146 338h14v14h-14zM182 338h14v14h-14zM146 366h14v14h-14zM182 394h14v14h-14zM146 422h14v14h-14zM182 450h14v14h-14zM146 478h14v14h-14zM50 426h12v12H50zM76 452h12v12H76zM50 478h12v12H50z" fill="#FFC27D"></path><rect y="528" width="288" height="52" fill="#101C26"></rect></svg>
+<div style="position: relative; padding: 14px 12px 30px; display: flex; flex-direction: column; gap: 12px">
+<span aria-hidden="true" style="align-self: center; width: 13px; height: 13px; border-radius: 50%; background: #0E1012"></span>
+<p style="margin: 20px 0 0; text-align: center; font-family: Sora, sans-serif; font-weight: 600; font-size: 58px; line-height: 1">09:17</p>
+<p style="margin: 0 0 18px; text-align: center; font-size: 16px">quarta-feira, 16 de dezembro</p>
+<div class="aviso" style="background: #fff; color: #1A1A1A; border-radius: 22px; padding: 14px 15px; display: flex; gap: 12px; align-items: flex-start"><img src="9096540c.png" alt="" style="flex: none; width: 40px; height: 40px; box-sizing: border-box; border-radius: 11px; border: 1px solid #D6DADD"><div style="flex: 1; min-width: 0; font-size: 15px; line-height: 1.4"><div style="display: flex; justify-content: space-between; gap: 8px; font-size: 14px; color: #50585E"><span>Edifica</span><span>agora</span></div><strong style="color: #B3261E">Manutenção atrasada</strong><br>Residencial Modelo: verificação dos extintores do subsolo.</div></div>
+<div class="aviso dois" style="background: #fff; color: #1A1A1A; border-radius: 22px; padding: 14px 15px; display: flex; gap: 12px; align-items: flex-start"><img src="9096540c.png" alt="" style="flex: none; width: 40px; height: 40px; box-sizing: border-box; border-radius: 11px; border: 1px solid #D6DADD"><div style="flex: 1; min-width: 0; font-size: 15px; line-height: 1.4"><div style="display: flex; justify-content: space-between; gap: 8px; font-size: 14px; color: #50585E"><span>Edifica</span><span>5 min</span></div><strong style="color: #1A1A1A">Vence em 3 dias</strong><br>Residencial Modelo: limpeza das caixas d’água.</div></div>
+</div>
+</div>
+</div>
+<figcaption style="text-align: center; font-size: 18px"><strong>No celular do gestor</strong><br>Notificação do aplicativo</figcaption>
+</figure>
+
+<figure style="margin: 0; flex: 1 1 250px; max-width: 316px; min-width: 0; display: flex; flex-direction: column; gap: 18px">
+<div style="flex: 1; box-sizing: border-box; min-height: 600px; padding: 9px; border-radius: 46px; background: #0E1012; box-shadow: 0 0 0 2px #4A4F53, 0 26px 50px rgba(70,30,0,.35); display: flex; flex-direction: column">
+<div style="flex: 1; border-radius: 37px; overflow: hidden; background: #EFE7DD; display: flex; flex-direction: column">
+<div style="background: #fff; padding: 14px 16px 12px; display: flex; flex-direction: column; gap: 10px"><span aria-hidden="true" style="align-self: center; width: 13px; height: 13px; border-radius: 50%; background: #0E1012"></span><div style="display: flex; align-items: center; gap: 10px"><img src="9096540c.png" alt="" style="flex: none; width: 42px; height: 42px; box-sizing: border-box; border-radius: 50%; border: 1px solid #D6DADD"><p style="margin: 0; flex: 1; min-width: 0; font-size: 15px; line-height: 1.3"><strong style="font-size: 17px">Edifica</strong><br>WhatsApp</p><img src="whatsapp.svg" alt="WhatsApp" style="flex: none; width: 34px; height: 34px"></div></div>
+<div style="flex: 1; padding: 16px 10px; display: flex; flex-direction: column; gap: 10px">
+<p style="margin: 0; align-self: center; background: #fff; border-radius: 8px; padding: 3px 12px; font-size: 13px; color: #50585E">Hoje</p>
+<div class="aviso" style="background: #fff; color: #111B21; border-radius: 4px 16px 16px 16px; padding: 12px 12px 8px; box-shadow: 0 1px 2px rgba(0,0,0,.18); font-size: 14.500px; line-height: 1.4; display: flex; flex-direction: column; gap: 5px">
+<p style="margin: 0 0 6px; font-weight: 700; font-size: 15px; line-height: 1.3">Aviso de Manutenção: Residencial Modelo - Atrasada</p>
+<p style="margin: 0; display: flex; gap: 7px"><span aria-hidden="true" style="flex: none">📅</span><span style="min-width: 0"><strong>Data Limite</strong>: 15/12/2026</span></p>
+<p style="margin: 0; display: flex; gap: 7px"><span aria-hidden="true" style="flex: none">⚙️</span><span style="min-width: 0"><strong>Sistema</strong>: Incêndio e Segurança</span></p>
+<p style="margin: 0; display: flex; gap: 7px"><span aria-hidden="true" style="flex: none">🔧</span><span style="min-width: 0"><strong>Subsistema</strong>: Todos os Extintores</span></p>
+<p style="margin: 0; display: flex; gap: 7px"><span aria-hidden="true" style="flex: none">📄</span><span style="min-width: 0"><strong>Tipo</strong>: Manutenção Preventiva</span></p>
+<p style="margin: 0; display: flex; gap: 7px"><span aria-hidden="true" style="flex: none">📋</span><span style="min-width: 0"><strong>Ação</strong>: Verificação do corpo e dos componentes</span></p>
+<p style="margin: 0; display: flex; gap: 7px"><span aria-hidden="true" style="flex: none">🛠️</span><span style="min-width: 0"><strong>Equipamento</strong>: Extintores do subsolo</span></p>
+<p style="margin: 8px 0 0; display: flex; gap: 7px"><span aria-hidden="true" style="flex: none">👉</span><span style="min-width: 0">Acesse mais detalhes aqui: <span style="color: #1B7F4B; text-decoration: underline">https://<wbr>painel.<wbr>edificaapp.com.br</span></span></p>
+<p style="margin: 0; text-align: right; font-size: 13px; color: #5B6870">09:17</p>
+</div>
+</div>
+<div aria-hidden="true" style="padding: 0 10px 16px; display: flex; align-items: center; gap: 8px"><span style="flex: 1; min-height: 42px; box-sizing: border-box; border-radius: 999px; background: #fff; padding: 10px 16px; font-size: 15px; line-height: 1.4; color: #5B6870">Mensagem</span><span style="flex: none; width: 42px; height: 42px; border-radius: 50%; background: #1FA855; display: flex; align-items: center; justify-content: center"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="3" width="6" height="11" rx="3"></rect><path d="M5 11a7 7 0 0 0 14 0M12 18v3"></path></svg></span></div>
+</div>
+</div>
+<figcaption style="text-align: center; font-size: 18px"><strong>No celular do funcionário</strong><br>Aviso pelo WhatsApp</figcaption>
+</figure>
+</div>
+</div>
+</section>
+
+<section style="background: #ECEEEF; padding: 96px max(5vw, 22px)">
+<div style="max-width: 1200px; margin: 0 auto; display: flex; flex-direction: column; gap: 40px">
+<div style="max-width: 780px; display: flex; flex-direction: column; gap: 16px">
+<h2 style="margin: 0; font-family: Sora, sans-serif; font-weight: 700; font-size: clamp(30px, 3.4vw, 44px); line-height: 1.12; letter-spacing: -0.02em; text-wrap: balance">Do pedido ao serviço feito, tudo fica registrado.</h2>
+<p style="margin: 0; font-size: 19px; color: #41484D">O gestor abre o painel e vê o que está pendente, o que atrasou, o que está em execução e o que já foi feito.</p>
+</div>
+<div role="group" aria-label="Exemplo do painel principal do Edifica" style="background: #fff; border: 1px solid #D6DADD; border-radius: 18px; overflow: hidden; box-shadow: 0 16px 50px rgba(26,26,26,.10); font-size: 15px; line-height: 1.45">
+<div style="display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 12px 22px; border-bottom: 1px solid #E4E7E9">
+<img src="c0cc118a.png" alt="" style="height: 38px; width: auto">
+<div style="display: flex; align-items: center; gap: 16px; color: #3A4349"><span style="font-weight: 500">Residencial Modelo</span><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.800" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9a6 6 0 0 1 12 0c0 6 2.500 7 2.500 7h-17S6 15 6 9M10 20a2.200 2.200 0 0 0 4 0"></path></svg></div>
+</div>
+<div style="display: flex">
+<div class="dash-menu" style="flex: none; width: 246px; box-sizing: border-box; padding: 18px 12px; border-right: 1px solid #E4E7E9; display: flex; flex-direction: column; gap: 3px">
+<sc-for list="{{ menu }}" as="i" hint-placeholder-count="10">
+<div style="display: flex; align-items: center; gap: 11px; min-height: 37px; padding: 0 12px; margin-left: {{ i.recuo }}; border-radius: 8px; background: {{ i.fundo }}; color: #2B343B; font-weight: 500"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.800" stroke-linecap="round" stroke-linejoin="round" style="flex: none"><path d="{{ i.icone }}"></path></svg><span>{{ i.nome }}</span></div>
+</sc-for>
+</div>
+<div class="miolo" style="flex: 1; min-width: 0; box-sizing: border-box; padding: 22px; background: #FBFBFC; display: flex; flex-direction: column; gap: 20px">
+<div style="background: #fff; border: 1px solid #E1E5E8; border-radius: 10px; padding: 18px">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 16px; margin-bottom: 14px"><strong style="font-size: 17px">Funil de execução</strong><span style="color: #5F6970">33 manutenções · 27 previstas pela norma no período</span></div>
+<div class="caixa-funil" style="border: 1px solid #E1E5E8; border-radius: 10px; overflow: hidden">
+<div aria-hidden="true" style="display: flex; height: 18px"><div style="width: 12%; background: #98A1AE"></div><div style="width: 6%; background: #FF8A0A"></div><div style="width: 18%; background: #00B8FF"></div><div style="flex: 1; background: #2B7BFF"></div></div>
+<div class="funil" style="display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1px; background: #E8EBED">
+<div class="etapa" style="background: #fff; padding: 16px; display: flex; flex-direction: column; align-items: flex-start; gap: 8px"><span style="display: flex; align-items: center; gap: 7px; color: #4E5960"><span style="flex: none; width: 9px; height: 9px; border-radius: 3px; background: #98A1AE"></span>Pendentes, sem data</span><strong style="font-size: 32px; line-height: 1.1; color: #667180">4</strong><span style="border: 1px solid #C2C8CE; background: #F1F3F5; border-radius: 6px; padding: 2px 8px; font-size: 14px; line-height: 1.35; font-weight: 500">3 manutenções da norma técnica</span><span class="frase" style="color: #4E5960">Falta definir a data e quem faz.</span></div>
+<div class="etapa" style="background: #fff; padding: 16px; display: flex; flex-direction: column; align-items: flex-start; gap: 8px"><span style="display: flex; align-items: center; gap: 7px; color: #4E5960"><span style="flex: none; width: 9px; height: 9px; border-radius: 3px; background: #FF8A0A"></span>Atrasadas</span><strong style="font-size: 32px; line-height: 1.1; color: #E86400">2</strong><span style="border: 1px solid #F3CF8E; background: #FFF7E3; color: #8A5A00; border-radius: 6px; padding: 2px 8px; font-size: 14px; line-height: 1.35; font-weight: 500">1 manutenção da norma técnica</span><span class="frase" style="color: #4E5960">Precisam de atenção agora.</span></div>
+<div class="etapa" style="background: #fff; padding: 16px; display: flex; flex-direction: column; align-items: flex-start; gap: 8px"><span style="display: flex; align-items: center; gap: 7px; color: #4E5960"><span style="flex: none; width: 9px; height: 9px; border-radius: 3px; background: #00B8FF"></span>Em execução</span><strong style="font-size: 32px; line-height: 1.1; color: #0086C9">6</strong><span style="border: 1px solid #B5D3FA; background: #EEF5FF; color: #1D55B4; border-radius: 6px; padding: 2px 8px; font-size: 14px; line-height: 1.35; font-weight: 500">5 manutenções da norma técnica</span><span class="frase" style="color: #4E5960">A equipe já começou.</span></div>
+<div class="etapa" style="background: #fff; padding: 16px; display: flex; flex-direction: column; align-items: flex-start; gap: 8px"><span style="display: flex; align-items: center; gap: 7px; color: #4E5960"><span style="flex: none; width: 9px; height: 9px; border-radius: 3px; background: #2B7BFF"></span>Concluídas no mês</span><strong style="font-size: 32px; line-height: 1.1; color: #1F5FE0">21</strong><span style="border: 1px solid #B5D3FA; background: #EEF5FF; color: #1D55B4; border-radius: 6px; padding: 2px 8px; font-size: 14px; line-height: 1.35; font-weight: 500">18 manutenções da norma técnica</span><span class="frase" style="color: #4E5960">Todas com comprovante.</span></div>
+</div>
+</div>
+</div>
+<div style="background: #fff; border: 1px solid #E1E5E8; border-radius: 10px; overflow: hidden">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 16px; padding: 16px 18px"><strong style="font-size: 17px">Próximos dias</strong><span style="color: #5F6970">as 5 mais próximas, de 17 previstas</span></div>
+<sc-for list="{{ proximos }}" as="x" hint-placeholder-count="5">
+<div class="prox" style="display: flex; align-items: center; gap: 8px 18px; padding: 11px 18px; border-top: 1px solid #EEF0F2"><span style="flex: none; min-width: 84px; white-space: nowrap; color: #4E5960">{{ x.data }}</span><span style="flex: 1; min-width: 0"><strong>{{ x.sistema }}</strong><span style="color: #5F6970"> - {{ x.item }}</span></span><span style="flex: none; border: 1px solid {{ x.borda }}; background: {{ x.fundo }}; color: {{ x.cor }}; border-radius: 6px; padding: 1px 8px; font-size: 13px; font-weight: 700">{{ x.origem }}</span></div>
+</sc-for>
+<p style="margin: 0; padding: 10px 18px 14px; border-top: 1px solid #EEF0F2; font-size: 14px; color: #5F6970">Painel com dados de exemplo</p>
+</div>
+</div>
+</div>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); gap: 28px 40px">
+<div><h3 style="margin: 0 0 6px; font-size: 20px">Chamado por QR Code</h3><p style="margin: 0; color: #41484D">Quem encontra o problema aponta a câmera e registra o local, sem baixar aplicativo e sem senha.</p></div>
+<div><h3 style="margin: 0 0 6px; font-size: 20px">Equipe e fornecedores no mesmo lugar</h3><p style="margin: 0; color: #41484D">Cada tarefa tem um responsável, seja um funcionário da edificação ou uma empresa contratada.</p></div>
+<div><h3 style="margin: 0 0 6px; font-size: 20px">Histórico para prestar contas</h3><p style="margin: 0; color: #41484D">Data, responsável e anexo de cada serviço, prontos para a assembleia, a diretoria ou o seguro.</p></div>
+</div>
+</div>
+</section>
+
+<section id="relatorios" style="background: #fff; padding: 96px max(5vw, 22px)">
+<div style="max-width: 1200px; margin: 0 auto; display: flex; flex-direction: column; gap: 24px">
+<div style="max-width: 780px; display: flex; flex-direction: column; gap: 16px; margin-bottom: 16px">
+<h2 style="margin: 0; font-family: Sora, sans-serif; font-weight: 700; font-size: clamp(30px, 3.4vw, 44px); line-height: 1.12; letter-spacing: -0.02em; text-wrap: balance">Relatórios: dados que comprovam e convencem.</h2>
+<p style="margin: 0; font-size: 19px; color: #41484D">PDF completo para auditoria ou compacto para assembleia. Cada item mostra a origem: norma técnica, chamado ou criada pela equipe.</p>
+</div>
+<div style="background: #ECEEEF; border-radius: 18px; padding: clamp(18px, 2.4vw, 30px); display: flex; flex-wrap: wrap; align-items: center; gap: 26px 36px">
+<div style="flex: 1 1 300px; min-width: 0; flex-basis: 100%; display: flex; flex-direction: column; gap: 10px">
+<div style="display: flex; align-items: center; gap: 16px"><svg aria-hidden="true" width="56" height="56" viewBox="0 0 48 48" style="flex: none"><rect x="2" y="6" width="44" height="36" rx="5" fill="#fff" stroke="#17643A" stroke-width="2.500"></rect><path d="M3 17V11a4 4 0 0 1 4-4h34a4 4 0 0 1 4 4v6z" fill="#17643A"></path><path d="M3.200 17H15v23.800H7a3.800 3.800 0 0 1-3.800-3.800z" fill="#D1FAE5"></path><path d="M3 25h42M3 33h42M15 17v24M30 17v24" stroke="#17643A" stroke-width="1.800" fill="none"></path></svg><div style="min-width: 0"><p style="margin: 0 0 2px; font-weight: 700; font-size: 16px; color: #17643A">Arquivo do Excel</p>
+<h3 style="margin: 0; font-family: Sora, sans-serif; font-weight: 700; font-size: 21px; line-height: 1.25">Planilha exportada com filtro e links</h3></div></div>
+<p style="margin: 0; max-width: 820px; color: #41484D">Todas as colunas essenciais: tipo, componente, status, datas, tempo de execução, colaborador, fornecedor, custo estimado e real, origem, links de fotos e documentos. Cabeçalho congelado, filtros já ativados e colunas de custo em R$.</p>
+</div>
+<div role="group" aria-label="Exemplo da planilha exportada" class="caixa-funil" style="flex: 1 1 100%; min-width: 0"><div style="background: #fff; border: 1px solid #D6DADD; border-radius: 12px; overflow: hidden; box-shadow: 0 10px 30px rgba(26,26,26,.08); font-size: 15px; line-height: 1.45">
+<div style="padding: 12px 14px; display: flex; align-items: center; gap: 10px; font-weight: 700; color: #41484D"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 48 48" style="flex: none"><rect x="2" y="6" width="44" height="36" rx="5" fill="#fff" stroke="#17643A" stroke-width="2.500"></rect><path d="M3 17V11a4 4 0 0 1 4-4h34a4 4 0 0 1 4 4v6z" fill="#17643A"></path><path d="M3.200 17H15v23.800H7a3.800 3.800 0 0 1-3.800-3.800z" fill="#D1FAE5"></path><path d="M3 25h42M3 33h42M15 17v24M30 17v24" stroke="#17643A" stroke-width="1.800" fill="none"></path></svg><span style="min-width: 0; overflow-wrap: anywhere">Manutenções_Exportadas.xlsx</span></div>
+<table class="plan" style="width: 100%; border-collapse: collapse; font-size: 14px; line-height: 1.35"><thead style="background: #F4F5F6"><tr><th scope="col" class="" style="padding: 9px 8px; font-weight: 700; text-align: left; ">Componente</th><th scope="col" class="c1" style="padding: 9px 8px; font-weight: 700; text-align: left; ">Sistema</th><th scope="col" class="" style="padding: 9px 8px; font-weight: 700; text-align: left; ">Status</th><th scope="col" class="c2" style="padding: 9px 8px; font-weight: 700; text-align: left; ">Frequência</th><th scope="col" class="c4" style="padding: 9px 8px; font-weight: 700; text-align: left; text-align: right; white-space: nowrap;">Estimado</th><th scope="col" class="c3" style="padding: 9px 8px; font-weight: 700; text-align: left; text-align: right; white-space: nowrap;">Real</th><th scope="col" class="c1" style="padding: 9px 8px; font-weight: 700; text-align: left; ">Fornecedor</th></tr></thead><tbody><tr><td class="c0" style="padding: 9px 8px; border-top: 1px solid #E4E7E9; font-weight: 700">Para-raios</td><td class="c1" style="padding: 9px 8px; border-top: 1px solid #E4E7E9; ">Elétrica</td><td class="" style="padding: 9px 8px; border-top: 1px solid #E4E7E9; "><span style="display: inline-block; padding: 2px 8px; border-radius: 6px; background: #D1FAE5; color: #0A5C3C; font-weight: 700">Concluída</span></td><td class="c2" style="padding: 9px 8px; border-top: 1px solid #E4E7E9; ">Anual</td><td class="c4" style="padding: 9px 8px; border-top: 1px solid #E4E7E9; text-align: right; white-space: nowrap;">R$ 850</td><td class="c3" style="padding: 9px 8px; border-top: 1px solid #E4E7E9; text-align: right; white-space: nowrap; font-weight: 700; color: #0A5C3C">R$ 790</td><td class="c1" style="padding: 9px 8px; border-top: 1px solid #E4E7E9; ">Contratado</td></tr><tr><td class="c0" style="padding: 9px 8px; border-top: 1px solid #E4E7E9; font-weight: 700">Elevador A</td><td class="c1" style="padding: 9px 8px; border-top: 1px solid #E4E7E9; ">Equipamentos</td><td class="" style="padding: 9px 8px; border-top: 1px solid #E4E7E9; "><span style="display: inline-block; padding: 2px 8px; border-radius: 6px; background: #FFD9D6; color: #8E1B12; font-weight: 700">Atrasada</span></td><td class="c2" style="padding: 9px 8px; border-top: 1px solid #E4E7E9; ">Mensal</td><td class="c4" style="padding: 9px 8px; border-top: 1px solid #E4E7E9; text-align: right; white-space: nowrap;">R$ 1.200</td><td class="c3" style="padding: 9px 8px; border-top: 1px solid #E4E7E9; text-align: right; white-space: nowrap;"><span aria-label="sem valor">–</span></td><td class="c1" style="padding: 9px 8px; border-top: 1px solid #E4E7E9; ">A definir</td></tr><tr><td class="c0" style="padding: 9px 8px; border-top: 1px solid #E4E7E9; font-weight: 700">Registros</td><td class="c1" style="padding: 9px 8px; border-top: 1px solid #E4E7E9; ">Hidráulica</td><td class="" style="padding: 9px 8px; border-top: 1px solid #E4E7E9; "><span style="display: inline-block; padding: 2px 8px; border-radius: 6px; background: #FFEFB0; color: #5C4300; font-weight: 700">Em execução</span></td><td class="c2" style="padding: 9px 8px; border-top: 1px solid #E4E7E9; ">Semestral</td><td class="c4" style="padding: 9px 8px; border-top: 1px solid #E4E7E9; text-align: right; white-space: nowrap;">R$ 640</td><td class="c3" style="padding: 9px 8px; border-top: 1px solid #E4E7E9; text-align: right; white-space: nowrap; font-weight: 700; color: #0A5C3C">R$ 480</td><td class="c1" style="padding: 9px 8px; border-top: 1px solid #E4E7E9; ">Equipe própria</td></tr><tr><td class="c0" style="padding: 9px 8px; border-top: 1px solid #E4E7E9; font-weight: 700">Gerador</td><td class="c1" style="padding: 9px 8px; border-top: 1px solid #E4E7E9; ">Elétrica</td><td class="" style="padding: 9px 8px; border-top: 1px solid #E4E7E9; "><span style="display: inline-block; padding: 2px 8px; border-radius: 6px; background: #D1FAE5; color: #0A5C3C; font-weight: 700">Concluída</span></td><td class="c2" style="padding: 9px 8px; border-top: 1px solid #E4E7E9; ">Mensal</td><td class="c4" style="padding: 9px 8px; border-top: 1px solid #E4E7E9; text-align: right; white-space: nowrap;">R$ 920</td><td class="c3" style="padding: 9px 8px; border-top: 1px solid #E4E7E9; text-align: right; white-space: nowrap; font-weight: 700; color: #0A5C3C">R$ 910</td><td class="c1" style="padding: 9px 8px; border-top: 1px solid #E4E7E9; ">Contratado</td></tr><tr><td class="c0" style="padding: 9px 8px; border-top: 1px solid #E4E7E9; font-weight: 700">Caixa d’água</td><td class="c1" style="padding: 9px 8px; border-top: 1px solid #E4E7E9; ">Higienização</td><td class="" style="padding: 9px 8px; border-top: 1px solid #E4E7E9; "><span style="display: inline-block; padding: 2px 8px; border-radius: 6px; background: #ECEEEF; color: #2B3338; font-weight: 700">Pendente</span></td><td class="c2" style="padding: 9px 8px; border-top: 1px solid #E4E7E9; ">Semestral</td><td class="c4" style="padding: 9px 8px; border-top: 1px solid #E4E7E9; text-align: right; white-space: nowrap;">R$ 380</td><td class="c3" style="padding: 9px 8px; border-top: 1px solid #E4E7E9; text-align: right; white-space: nowrap;"><span aria-label="sem valor">–</span></td><td class="c1" style="padding: 9px 8px; border-top: 1px solid #E4E7E9; ">A definir</td></tr><tr><td class="c0" style="padding: 9px 8px; border-top: 1px solid #E4E7E9; font-weight: 700">Bombas</td><td class="c1" style="padding: 9px 8px; border-top: 1px solid #E4E7E9; ">Hidráulica</td><td class="" style="padding: 9px 8px; border-top: 1px solid #E4E7E9; "><span style="display: inline-block; padding: 2px 8px; border-radius: 6px; background: #D1FAE5; color: #0A5C3C; font-weight: 700">Concluída</span></td><td class="c2" style="padding: 9px 8px; border-top: 1px solid #E4E7E9; ">Semestral</td><td class="c4" style="padding: 9px 8px; border-top: 1px solid #E4E7E9; text-align: right; white-space: nowrap;">R$ 560</td><td class="c3" style="padding: 9px 8px; border-top: 1px solid #E4E7E9; text-align: right; white-space: nowrap; font-weight: 700; color: #0A5C3C">R$ 530</td><td class="c1" style="padding: 9px 8px; border-top: 1px solid #E4E7E9; ">Equipe própria</td></tr></tbody></table>
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 16px; padding: 11px 14px; border-top: 1px solid #E4E7E9; font-size: 14px; color: #41484D"><span>6 de 147 registros · Filtros ativos</span><strong style="color: #9A4506">Exportar tudo</strong></div>
+</div></div>
+</div>
+<div style="background: #FDEBDB; border-radius: 18px; padding: clamp(18px, 2.4vw, 30px); display: flex; flex-wrap: wrap; align-items: center; gap: 26px 36px">
+<div style="flex: 1 1 300px; min-width: 0; display: flex; flex-direction: column; gap: 10px">
+<h3 style="margin: 0; font-family: Sora, sans-serif; font-weight: 700; font-size: 21px; line-height: 1.25">Relatório detalhado com imagens</h3>
+<p style="margin: 0; color: #41484D">Versão completa, para auditoria e jurídico, ou compacta, para a assembleia (4 a 5 páginas no lugar de 20). Fotos em miniatura, links para as imagens originais e os documentos, tempo de execução calculado automaticamente e todas as informações para a prestação de contas.</p>
+</div>
+<div role="group" aria-label="Exemplo do relatório detalhado" class="caixa-funil" style="flex: 1.15 1 min(100%, 420px); min-width: 0"><div style="background: #fff; border: 1px solid #D6DADD; border-radius: 12px; overflow: hidden; box-shadow: 0 10px 30px rgba(26,26,26,.08); font-size: 15px; line-height: 1.45">
+<div style="background: #F5821F; padding: 12px 18px; font-family: Sora, sans-serif; font-weight: 700; font-size: 16px">Manutenção de 23/05/2026</div>
+<div style="padding: 16px 18px 8px; display: flex; flex-direction: column; gap: 5px"><div><span style="color: #4A5257">Sistema:</span> <strong>Jardim</strong></div><div><span style="color: #4A5257">Ação:</span> <strong>Triagem e reparo</strong></div><div><span style="color: #4A5257">Data:</span> <strong>23/05/2026</strong></div><div><span style="color: #4A5257">Tipo:</span> <strong>Atividade recorrente</strong></div><div><span style="color: #4A5257">Colaboradores:</span> <strong>Equipe de manutenção</strong></div><div><span style="color: #4A5257">Frequência:</span> <strong>Semanal</strong></div><div><span style="color: #4A5257">Descrição:</span> <strong>Manutenção geral da portaria e triagem.</strong></div><div><span style="color: #4A5257">Observação:</span> <strong>Foram vistoriadas as lâmpadas defeituosas.</strong></div></div>
+<div style="padding: 8px 18px 18px; display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1fr); gap: 12px"><figure style="margin: 0; display: flex; flex-direction: column; gap: 4px; min-width: 0; "><img src="6231cb44.jpg" alt="Portaria, foto do relatório" style="display: block; width: 100%; flex: 1 1 auto; min-height: 0; object-fit: cover; border-radius: 10px"><figcaption style="font-size: 14px; color: #41484D">Portaria</figcaption></figure><figure style="margin: 0; display: flex; flex-direction: column; gap: 4px; min-width: 0; grid-column: 2; grid-row: 1 / span 2"><img src="1db92158.jpg" alt="Triagem, foto do relatório" style="display: block; width: 100%; flex: 1 1 auto; min-height: 0; object-fit: cover; border-radius: 10px"><figcaption style="font-size: 14px; color: #41484D">Triagem</figcaption></figure><figure style="margin: 0; display: flex; flex-direction: column; gap: 4px; min-width: 0; "><img src="31f292fc.jpg" alt="Iluminação, foto do relatório" style="display: block; width: 100%; flex: 1 1 auto; min-height: 0; object-fit: cover; border-radius: 10px"><figcaption style="font-size: 14px; color: #41484D">Iluminação</figcaption></figure></div>
+</div></div>
+</div>
+</div>
+</section>
+
+<section id="foto" style="background: #1A1A1A; color: #fff; padding: 96px max(5vw, 22px)">
+<div style="max-width: 1200px; margin: 0 auto; display: flex; flex-direction: column; gap: 44px">
+<div style="max-width: 780px; display: flex; flex-direction: column; gap: 16px">
+<h2 style="margin: 0; font-family: Sora, sans-serif; font-weight: 700; font-size: clamp(30px, 3.4vw, 44px); line-height: 1.12; letter-spacing: -0.02em; text-wrap: balance">Água, gás e energia lidos com uma foto.</h2>
+<p style="margin: 0; font-size: 19px; color: #D6D6D6">A equipe fotografa o medidor, o Edifica reconhece os números e guarda a leitura com data e imagem. Sem caderno e sem digitação.</p>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 290px), 1fr)); gap: 24px">
+<div style="background: #fff; color: #1A1A1A; border-radius: 22px; overflow: hidden">
+<svg role="img" aria-label="Hidrômetro com os números reconhecidos na foto" viewBox="0 0 320 220" style="display: block; width: 100%; height: auto; background: #CFE6F2">
+<rect y="106" width="320" height="38" fill="#7C8B94"></rect><rect y="106" width="320" height="10" fill="#9DABB3"></rect>
+<circle cx="160" cy="114" r="94" fill="#1B5E9B"></circle><circle cx="160" cy="110" r="82" fill="#FAFBF8"></circle>
+<rect x="94" y="84" width="132" height="36" rx="4" fill="#15222A"></rect><rect x="186" y="84" width="40" height="36" rx="4" fill="#C0302B"></rect>
+<text x="140" y="110" text-anchor="middle" font-family="Sora, sans-serif" font-weight="700" font-size="21" letter-spacing="2" fill="#fff">00358</text><text x="207" y="110" text-anchor="middle" font-family="Sora, sans-serif" font-weight="700" font-size="21" letter-spacing="1" fill="#fff">72</text>
+<text x="160" y="72" text-anchor="middle" font-family="DM Sans, sans-serif" font-weight="700" font-size="16" fill="#15222A">m³</text><circle cx="160" cy="152" r="17" fill="none" stroke="#15222A" stroke-width="2"></circle><path d="M160 152l8-11" stroke="#C0302B" stroke-width="3" stroke-linecap="round"></path>
+<path d="M82 88V72h16M222 72h16v16M238 116v16h-16M98 132H82v-16" fill="none" stroke="#F5821F" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"></path>
+</svg>
+<div style="padding: 22px 24px 26px"><p style="margin: 0; font-weight: 700; font-size: 20px">Água</p><p style="margin: 2px 0 10px; font-family: Sora, sans-serif; font-weight: 700; font-size: 30px; line-height: 1.25">358,72 m³</p><p style="margin: 0; color: #41484D">Hidrômetro geral, blocos, poços e unidades.</p></div>
+</div>
+<div style="background: #fff; color: #1A1A1A; border-radius: 22px; overflow: hidden">
+<svg role="img" aria-label="Medidor de gás com os números reconhecidos na foto" viewBox="0 0 320 220" style="display: block; width: 100%; height: auto; background: #F7DFC2">
+<rect x="104" y="0" width="22" height="44" fill="#C9962E"></rect><rect x="194" y="0" width="22" height="44" fill="#C9962E"></rect><rect x="98" y="30" width="34" height="16" rx="3" fill="#8A6318"></rect><rect x="188" y="30" width="34" height="16" rx="3" fill="#8A6318"></rect>
+<rect x="62" y="44" width="196" height="150" rx="24" fill="#A9B2B8"></rect><rect x="62" y="44" width="196" height="136" rx="24" fill="#D3D9DD"></rect>
+<rect x="84" y="74" width="152" height="74" rx="8" fill="#FAFBF8"></rect><rect x="94" y="88" width="132" height="36" rx="4" fill="#15222A"></rect><rect x="174" y="88" width="52" height="36" rx="4" fill="#C0302B"></rect>
+<text x="134" y="114" text-anchor="middle" font-family="Sora, sans-serif" font-weight="700" font-size="21" letter-spacing="2" fill="#fff">1204</text><text x="201" y="114" text-anchor="middle" font-family="Sora, sans-serif" font-weight="700" font-size="21" letter-spacing="1" fill="#fff">318</text><text x="160" y="142" text-anchor="middle" font-family="DM Sans, sans-serif" font-weight="700" font-size="14" fill="#15222A">m³</text>
+<path d="M76 88V66h22M222 66h22v22M244 134v22h-22M98 156H76v-22" fill="none" stroke="#F5821F" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"></path>
+</svg>
+<div style="padding: 22px 24px 26px"><p style="margin: 0; font-weight: 700; font-size: 20px">Gás</p><p style="margin: 2px 0 10px; font-family: Sora, sans-serif; font-weight: 700; font-size: 30px; line-height: 1.25">1.204,318 m³</p><p style="margin: 0; color: #41484D">Medidor geral, cozinhas e unidades.</p></div>
+</div>
+<div style="background: #fff; color: #1A1A1A; border-radius: 22px; overflow: hidden">
+<svg role="img" aria-label="Medidor de energia com os números reconhecidos na foto" viewBox="0 0 320 220" style="display: block; width: 100%; height: auto; background: #DDE1E4">
+<rect x="80" y="14" width="160" height="196" rx="18" fill="#6A747B"></rect><rect x="80" y="14" width="160" height="184" rx="18" fill="#3A4349"></rect><rect x="94" y="28" width="132" height="156" rx="10" fill="#F2F4F3"></rect>
+<rect x="104" y="60" width="112" height="46" rx="5" fill="#BFD3B2"></rect><text x="160" y="91" text-anchor="middle" font-family="Sora, sans-serif" font-weight="700" font-size="24" letter-spacing="3" fill="#15222A">48213</text><text x="160" y="50" text-anchor="middle" font-family="DM Sans, sans-serif" font-weight="700" font-size="15" fill="#15222A">kWh</text>
+<circle cx="124" cy="136" r="6" fill="#C0302B"></circle><rect x="142" y="130" width="70" height="5" rx="2" fill="#AEB5BA"></rect><rect x="142" y="142" width="50" height="5" rx="2" fill="#AEB5BA"></rect><path d="M162 154l-9 13h10l-4 12" fill="none" stroke="#3A4349" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"></path>
+<path d="M88 74V50h22M210 50h22v24M232 94v24h-22M110 118H88V94" fill="none" stroke="#F5821F" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"></path>
+</svg>
+<div style="padding: 22px 24px 26px"><p style="margin: 0; font-weight: 700; font-size: 20px">Energia</p><p style="margin: 2px 0 10px; font-family: Sora, sans-serif; font-weight: 700; font-size: 30px; line-height: 1.25">48.213 kWh</p><p style="margin: 0; color: #41484D">Medidor da concessionária, áreas comuns e unidades.</p></div>
+</div>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 290px), 1fr)); gap: 24px">
+<p style="margin: 0; color: #D6D6D6"><strong style="color: #fff">No dia a dia.</strong> Acompanhe o consumo do medidor geral e compare com os dias anteriores.</p>
+<p style="margin: 0; color: #D6D6D6"><strong style="color: #fff">No rateio.</strong> As leituras das unidades ficam organizadas, cada uma com a sua foto.</p>
+<p style="margin: 0; color: #D6D6D6"><strong style="color: #fff">Sem instalar nada.</strong> Basta o celular de um funcionário da edificação.</p>
+</div>
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 16px 24px">
+<a href="{{ waFoto }}" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; min-height: 56px; box-sizing: border-box; padding: 12px 28px; line-height: 1.3; border-radius: 999px; background: #F5821F; color: #1A1A1A; text-decoration: none; font-weight: 700">Quero ler por foto</a>
+<p style="margin: 0; font-size: 15px; color: #C9C9C9">Medidores ilustrativos, com números de exemplo</p>
+</div>
+</div>
+</section>
+
+<section id="duvidas" style="background: #ECEEEF; padding: 96px max(5vw, 22px)">
+<div style="max-width: 1200px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 400px), 1fr)); gap: 56px; align-items: start">
+<div style="display: flex; flex-direction: column; gap: 20px; align-items: flex-start">
+<h2 style="margin: 0; font-family: Sora, sans-serif; font-weight: 700; font-size: clamp(30px, 3.4vw, 44px); line-height: 1.12; letter-spacing: -0.02em; text-wrap: balance">Use por 30 dias antes de decidir</h2>
+<p style="margin: 0; font-size: 19px; color: #41484D">Monte o plano, coloque a equipe para usar e veja o resultado na sua edificação.</p>
+<a href="{{ waEdifica }}" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; min-height: 56px; box-sizing: border-box; padding: 12px 28px; line-height: 1.3; border-radius: 999px; background: #F5821F; color: #1A1A1A; text-decoration: none; font-weight: 700">Quero testar o Edifica</a>
+</div>
+<div style="display: flex; flex-direction: column">
+<details open="" style="border-top: 1px solid #B9C0C4; padding: 6px 0"><summary style="display: flex; justify-content: space-between; align-items: center; gap: 16px; min-height: 52px; font-weight: 700; font-size: 18px">O Edifica serve só para condomínios?<span class="mais" aria-hidden="true" style="font-size: 26px; font-weight: 400">+</span></summary><p style="margin: 0 0 16px; color: #41484D">Não. Ele atende também resorts, empresas, escolas, hospitais e outras edificações.</p></details>
+<details style="border-top: 1px solid #B9C0C4; padding: 6px 0"><summary style="display: flex; justify-content: space-between; align-items: center; gap: 16px; min-height: 52px; font-weight: 700; font-size: 18px">Sou obrigado a seguir o plano sugerido?<span class="mais" aria-hidden="true" style="font-size: 26px; font-weight: 400">+</span></summary><p style="margin: 0 0 16px; color: #41484D">Não. Você escolhe quais manutenções ativar, define a data e quem executa, e pode criar atividades próprias da sua rotina.</p></details>
+<details style="border-top: 1px solid #B9C0C4; padding: 6px 0"><summary style="display: flex; justify-content: space-between; align-items: center; gap: 16px; min-height: 52px; font-weight: 700; font-size: 18px">A leitura por foto já vem no Edifica?<span class="mais" aria-hidden="true" style="font-size: 26px; font-weight: 400">+</span></summary><p style="margin: 0 0 16px; color: #41484D">Ela é um módulo opcional, contratado conforme a quantidade de medidores.</p></details>
+<details style="border-top: 1px solid #B9C0C4; padding: 6px 0"><summary style="display: flex; justify-content: space-between; align-items: center; gap: 16px; min-height: 52px; font-weight: 700; font-size: 18px">Preciso trocar os medidores?<span class="mais" aria-hidden="true" style="font-size: 26px; font-weight: 400">+</span></summary><p style="margin: 0 0 16px; color: #41484D">Não. A leitura é feita com a foto do medidor que o prédio já tem.</p></details>
+<details style="border-top: 1px solid #B9C0C4; border-bottom: 1px solid #B9C0C4; padding: 6px 0"><summary style="display: flex; justify-content: space-between; align-items: center; gap: 16px; min-height: 52px; font-weight: 700; font-size: 18px">Quanto custa?<span class="mais" aria-hidden="true" style="font-size: 26px; font-weight: 400">+</span></summary><p style="margin: 0 0 16px; color: #41484D">Depende do porte da edificação e dos módulos escolhidos. Conte como é o seu prédio pelo WhatsApp e enviamos a proposta.</p></details>
+</div>
+</div>
+</section>
+</main>
+
+<footer style="background: #1A1A1A; color: #D6D6D6; padding: 56px max(5vw, 22px); font-size: 16px">
+<div style="max-width: 1200px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); gap: 36px">
+<div style="display: flex; flex-direction: column; gap: 10px; align-items: flex-start"><img src="f9ac144a.png" alt="Edifica" style="height: 52px; width: auto"><p style="margin: 0">Controle de manutenção predial</p></div>
+<div style="display: flex; flex-direction: column; gap: 10px; align-items: flex-start"><a href="https://www.edificaapp.com.br" target="_blank" rel="noopener" style="color: #fff">edificaapp.com.br</a><a href="https://www.instagram.com/edificaapp/" target="_blank" rel="noopener" style="color: #fff">@edificaapp</a><p style="margin: 0; max-width: 100%; overflow-wrap: anywhere">contato@edificaapp.com.br</p></div>
+<div style="display: flex; flex-direction: column; gap: 10px"><p style="margin: 0; display: flex; align-items: center; gap: 10px"><img src="whatsapp.svg" alt="WhatsApp" style="width: 28px; height: 28px">(85) 99234-5768</p><p style="margin: 0">Avenida Santos Dumont, 2789, sala 506<br>Aldeota, Fortaleza/CE</p></div>
+</div>
+</footer>
+<sc-if value="{{ popup }}" hint-placeholder-val="{{ false }}">
+<div onClick="{{ fecharPopup }}" aria-hidden="true" style="position: fixed; inset: 0; z-index: 40; background: rgba(26,26,26,.62)"></div>
+<div id="liberar" role="dialog" aria-modal="true" aria-labelledby="lib-titulo" onKeyDown="{{ teclas }}" style="position: absolute; z-index: 41; top: {{ popTopo }}; left: 50%; transform: translateX(-50%); width: calc(100% - 32px); max-width: 460px; box-sizing: border-box; padding: 26px clamp(20px, 5vw, 30px) 28px; border-radius: 22px; background: #fff; box-shadow: 0 24px 70px rgba(0,0,0,.35)">
+<form onSubmit="{{ liberar }}" novalidate style="margin: 0; display: flex; flex-direction: column; gap: 16px">
+<div style="display: flex; align-items: flex-start; justify-content: space-between; gap: 12px">
+<h2 id="lib-titulo" style="margin: 6px 0 0; min-width: 0; font-family: Sora, sans-serif; font-weight: 700; font-size: 25px; line-height: 1.2; letter-spacing: -0.01em">Libere o seu plano de manutenção</h2>
+<button type="button" onClick="{{ fecharPopup }}" aria-label="Fechar" style="flex: none; width: 44px; height: 44px; padding: 0; border: 0; border-radius: 50%; background: #ECEEEF; color: #1A1A1A; display: flex; align-items: center; justify-content: center; cursor: pointer"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2.200" stroke-linecap="round"><path d="M4 4l10 10M14 4L4 14"></path></svg></button>
+</div>
+<p style="margin: 0; color: #41484D">Preencha seus dados para continuar marcando o que o seu prédio tem.</p>
+<div style="display: flex; flex-direction: column; gap: 5px">
+<label for="lib-nome" style="font-weight: 700; font-size: 16px">Nome</label>
+<input id="lib-nome" name="name" type="text" autocomplete="name" value="{{ cNome }}" onChange="{{ digNome }}" placeholder="Seu nome" maxlength="90" style="width: 100%; min-height: 52px; box-sizing: border-box; padding: 0 14px; border: 2px solid {{ eNome.borda }}; border-radius: 12px; background: #fff; color: #1A1A1A; font: 400 17px/1.2 'DM Sans', sans-serif">
+<p role="alert" style="display: {{ eNome.ver }}; margin: 0; font-size: 15px; color: #A3170B">{{ eNome.texto }}</p>
+</div>
+<div style="display: flex; flex-direction: column; gap: 5px">
+<label for="lib-fone" style="font-weight: 700; font-size: 16px">Telefone com DDD</label>
+<input id="lib-fone" name="tel" type="tel" autocomplete="tel" value="{{ cFone }}" onChange="{{ digFone }}" placeholder="(85) 99999-9999" maxlength="90" style="width: 100%; min-height: 52px; box-sizing: border-box; padding: 0 14px; border: 2px solid {{ eFone.borda }}; border-radius: 12px; background: #fff; color: #1A1A1A; font: 400 17px/1.2 'DM Sans', sans-serif">
+<p role="alert" style="display: {{ eFone.ver }}; margin: 0; font-size: 15px; color: #A3170B">{{ eFone.texto }}</p>
+</div>
+<div style="display: flex; flex-direction: column; gap: 5px">
+<label for="lib-mail" style="font-weight: 700; font-size: 16px">E-mail</label>
+<input id="lib-mail" name="email" type="email" autocomplete="email" value="{{ cMail }}" onChange="{{ digMail }}" placeholder="voce@exemplo.com" maxlength="90" style="width: 100%; min-height: 52px; box-sizing: border-box; padding: 0 14px; border: 2px solid {{ eMail.borda }}; border-radius: 12px; background: #fff; color: #1A1A1A; font: 400 17px/1.2 'DM Sans', sans-serif">
+<p role="alert" style="display: {{ eMail.ver }}; margin: 0; font-size: 15px; color: #A3170B">{{ eMail.texto }}</p>
+</div>
+<button type="submit" style="min-height: 56px; margin-top: 4px; padding: 10px 22px; border: 0; border-radius: 999px; background: #F5821F; color: #1A1A1A; font: 700 18px/1.2 'DM Sans', sans-serif; cursor: pointer">Liberar o meu plano</button>
+<p style="margin: 0; font-size: 15px; line-height: 1.45; color: #50585E">Usamos seus dados só para falar com você sobre o Edifica. Eles seguem junto com o plano quando você envia pelo WhatsApp.</p>
+</form>
+</div>
+</sc-if>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1280,"height":8640}}'>
+class Component extends DCLogic {
+  state = {
+    tem: ['ele', 'por', 'bom'],
+    marca: { ele1: true, agua: true, ext: true, ilu: true },
+    freq: {}, criar: false, proprias: [], novoNome: '', novoFreq: 'Semanal', seq: 1,
+    livre: false, popup: false, popTopo: '40px', cNome: '', cFone: '', cMail: '', erros: {}
+  };
+  // abre o pop-up perto do toque e guarda a escolha para aplicar depois de liberar
+  pedir(e, acao) {
+    this.acao = acao;
+    const el = e && (e.currentTarget || e.target);
+    const pagina = el && el.closest && el.closest('#pagina');
+    let topo = 40;
+    if (pagina) {
+      const r = pagina.getBoundingClientRect(), b = el.getBoundingClientRect(), z = r.width / pagina.offsetWidth || 1, h = window.innerHeight;
+      topo = h < 1500 ? -r.top / z + Math.max(16, (h / z - 620) / 2) : (b.top - r.top) / z - 240;
+    }
+    this.origem = el;
+    this.setState({ popup: true, erros: {}, popTopo: Math.max(16, Math.round(topo)) + 'px' });
+    setTimeout(() => { const c = document.getElementById('lib-nome'); if (c) c.focus(); }, 80);
+  }
+  fechar() {
+    this.setState({ popup: false });
+    const o = this.origem; if (o && o.focus) setTimeout(() => o.focus({ preventScroll: true }), 30);
+  }
+  renderVals() {
+    const wa = (m) => 'https://wa.me/5585992345768?text=' + encodeURIComponent(m);
+    const base = 'Olá, vim do site e quero saber mais sobre o Edifica, gestão de manutenção predial.';
+    const predio = [
+      ['ele', 'Elevador'], ['por', 'Portão automático'], ['bom', 'Bombas d’água'], ['cam', 'Câmeras'], ['ger', 'Gerador'], ['spda', 'Para-raios'],
+      ['gas', 'Central de gás'], ['hid', 'Hidrantes'], ['ala', 'Alarme de incêndio'], ['pcf', 'Portas corta-fogo'], ['pis', 'Piscina'], ['sau', 'Sauna'],
+      ['pla', 'Playground'], ['aca', 'Academia'], ['qua', 'Quadra esportiva'], ['arc', 'Ar-condicionado'], ['sol', 'Placas solares'], ['poc', 'Poço'], ['fac', 'Fachada com cerâmica']
+    ];
+    // id, nome, sistema, periodicidade do plano, item do prédio
+    const plano = [
+      ['ele1', 'Manutenção e inspeção dos elevadores', 'Equipamentos', 'Mensal', 'ele'],
+      ['ele2', 'Teste dos painéis e interfones do elevador', 'Equipamentos', 'Semanal', 'ele'],
+      ['por', 'Lubrificação e inspeção do portão de veículos', 'Acabamentos', 'Mensal', 'por'],
+      ['bom', 'Manutenção das bombas', 'Hidráulica', 'Semestral', 'bom'],
+      ['cam', 'Verificação do sistema de câmeras', 'Elétrica e Automação', 'Quinzenal', 'cam'],
+      ['ger', 'Teste de funcionamento do gerador', 'Elétrica e Automação', 'Quinzenal', 'ger'],
+      ['spda', 'Inspeção do para-raios com laudo', 'Elétrica e Automação', 'Anual', 'spda'],
+      ['gas1', 'Verificação de vazamentos na central de gás', 'Gás', 'Semanal', 'gas'],
+      ['gas2', 'Inspeção periódica da rede de gás', 'Gás', 'Quinquenal', 'gas'],
+      ['hid1', 'Teste das bombas de hidrante', 'Incêndio e Segurança', 'Quinzenal', 'hid'],
+      ['hid2', 'Ensaio hidrostático das mangueiras', 'Incêndio e Segurança', 'Anual', 'hid'],
+      ['ala', 'Verificação das botoeiras do alarme', 'Incêndio e Segurança', 'Semestral', 'ala'],
+      ['pcf', 'Verificação das portas corta-fogo', 'Incêndio e Segurança', 'Trimestral', 'pcf'],
+      ['pis1', 'Controle da água da piscina', 'Infraestrutura e Lazer', 'Quinzenal', 'pis'],
+      ['pis2', 'Limpeza dos filtros da piscina', 'Infraestrutura e Lazer', 'Mensal', 'pis'],
+      ['sau', 'Drenagem do gerador de vapor da sauna', 'Infraestrutura e Lazer', 'Semanal', 'sau'],
+      ['pla1', 'Verificação dos brinquedos do playground', 'Infraestrutura e Lazer', 'Mensal', 'pla'],
+      ['pla2', 'Vistoria técnica do playground', 'Infraestrutura e Lazer', 'Anual', 'pla'],
+      ['aca', 'Inspeção dos aparelhos da academia', 'Equipamentos', 'Mensal', 'aca'],
+      ['qua', 'Verificação das estruturas da quadra', 'Infraestrutura e Lazer', 'Trimestral', 'qua'],
+      ['arc', 'Manutenção do ar-condicionado', 'Equipamentos', 'Trimestral', 'arc'],
+      ['sol', 'Verificação das placas solares', 'Equipamentos', 'Mensal', 'sol'],
+      ['poc', 'Limpeza e análise da água do poço', 'Hidráulica', 'Anual', 'poc'],
+      ['fac1', 'Verificação da fachada', 'Revestimento Externo', 'Anual', 'fac'],
+      ['fac2', 'Teste de percussão da fachada', 'Revestimento Externo', 'Trienal', 'fac'],
+      ['agua', 'Limpeza das caixas d’água', 'Higienização', 'Semestral', ''],
+      ['ext', 'Verificação dos extintores', 'Incêndio e Segurança', 'Mensal', ''],
+      ['rec', 'Recarga dos extintores', 'Incêndio e Segurança', 'Anual', ''],
+      ['ilu', 'Teste da iluminação de emergência', 'Elétrica e Automação', 'Quinzenal', ''],
+      ['rea', 'Reaperto dos quadros de energia', 'Elétrica e Automação', 'Semestral', ''],
+      ['cal', 'Limpeza de calhas e cobertura', 'Estrutural', 'Semestral', '']
+    ];
+    const cores = {
+      'Elétrica e Automação': ['#FFE27A', '#4D3A00'], 'Incêndio e Segurança': ['#FFD0CB', '#8E1B12'], 'Hidráulica': ['#C5E4FF', '#0B4A80'],
+      'Higienização': ['#BDEEE6', '#0A544A'], 'Equipamentos': ['#E1D6FB', '#4B2E91'], 'Infraestrutura e Lazer': ['#CDEFC4', '#22591A'],
+      'Gás': ['#FFD3A6', '#793800'], 'Estrutural': ['#D8DDE2', '#333D46'], 'Acabamentos': ['#F7D3E6', '#7D1B52'],
+      'Revestimento Externo': ['#E9D8C6', '#5B3A1B'], 'Rotina da equipe': ['#1A1A1A', '#FFFFFF']
+    };
+    const { tem, marca, freq, criar, proprias, novoNome, novoFreq, seq, livre, popup, popTopo, cNome, cFone, cMail, erros } = this.state;
+    const trava = (acao) => (e) => (livre ? acao() : this.pedir(e, acao));
+    const falha = (k) => ({ ver: erros[k] ? 'block' : 'none', texto: erros[k] || '', borda: erros[k] ? '#A3170B' : '#AEB5BA' });
+    const dados = livre ? '\n\nNome: ' + cNome.trim() + '\nTelefone: ' + cFone + '\nE-mail: ' + cMail.trim() : '';
+    const doPredio = tem.flatMap((id) => plano.filter((p) => p[4] === id));
+    const itens = doPredio.concat(plano.filter((p) => !p[4])).map((p) => ({ id: p[0], nome: p[1], sistema: p[2], ideal: p[3], freq: freq[p[0]] || p[3], on: !!marca[p[0]] }));
+    const minhas = proprias.map((p) => ({ id: p.id, nome: p.nome, sistema: 'Rotina da equipe', freq: freq[p.id] || p.freq, on: !!marca[p.id], propria: true }));
+    const todos = minhas.concat(itens);
+    const ativos = todos.filter((i) => i.on);
+    const quando = [['Diária', 'Todo dia'], ['Semanal', 'Toda semana'], ['Quinzenal', 'A cada 15 dias'], ['Mensal', 'Todo mês'], ['Bimestral', 'A cada 2 meses'], ['Trimestral', 'A cada 3 meses'], ['Semestral', 'A cada 6 meses'], ['Anual', 'Uma vez por ano'], ['Trienal', 'A cada 3 anos'], ['Quinquenal', 'A cada 5 anos']];
+    const n = ativos.length;
+    const texto = n ? base + '\n\nMontei esta rotina:\n' + ativos.map((i) => '- ' + i.nome + ' (' + i.freq.toLowerCase() + (i.propria ? ', da equipe' : '') + ')').join('\n') + dados + '\n\n(cód. ST-EDF)' : base + dados + (dados ? '\n\n' : ' ') + '(cód. ST-EDF)';
+    const incluir = (nome, f) => this.setState({ proprias: [{ id: 'eq' + seq, nome, freq: f }].concat(proprias), marca: { ...marca, ['eq' + seq]: true }, seq: seq + 1, novoNome: '' });
+    const prontas = [['Limpeza das áreas comuns', 'Diária'], ['Ronda de portões e interfone', 'Diária'], ['Conferência das lâmpadas', 'Semanal'], ['Rega e poda do jardim', 'Semanal'], ['Estoque de material de limpeza', 'Mensal']];
+    const I = {
+      painel: 'M4 14a8 8 0 1 1 16 0M12 14l3-4M6 19h12', chave: 'M14.500 6.500a4 4 0 0 0-5 5L4 17l3 3 5.500-5.500a4 4 0 0 0 5-5L15 12l-3-3z', fone: 'M5 4h4l2 5-2.500 1.500a11 11 0 0 0 5 5L15 13l5 2v4a1 1 0 0 1-1 1A15 15 0 0 1 4 5a1 1 0 0 1 1-1z',
+      predio: 'M5 21V4h9v17M14 9h5v12M3 21h18M8 8h3M8 12h3M8 16h3', caixa: 'M4 5h16v4H4zM5 9v10h14V9M10 13h4', cifrao: 'M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18M15 9c-1-1.500-6-1.500-6 .8 0 2.700 6 1.200 6 4 0 2.500-5 2.500-6 .7M12 6.500v11',
+      blocos: 'M4 8h8v12H4zM12 12h8v8h-8M14 4h6v5h-6z'
+    };
+    const menu = [['Dashboards', I.painel, 1], ['Manutenções', I.chave, 2], ['Chamados', I.fone, 3], ['Multiedificações', I.predio, 3], ['Registros Básicos', I.caixa], ['Manutenção Predial', I.chave], ['Financeiro', I.cifrao], ['Estoque', I.blocos]];
+    const prox = [['20/12/2026', 'Higienização', 'Caixas d’água - Limpeza', 1], ['21/12/2026', 'Incêndio e Segurança', 'Extintores - Verificação do corpo e componentes', 1], ['21/12/2026', 'Elétrica e Automação', 'Iluminação de emergência - Teste das lâmpadas', 1], ['22/12/2026', 'Equipamentos', 'Elevadores - Manutenção e inspeção', 1], ['23/12/2026', 'Rotina da equipe', 'Jardim - Rega e poda', 0]];
+    const dias = ['D', 'S', 'T', 'Q', 'Q', 'S', 'S', '', ''].concat(Array.from({ length: 31 }, (_, i) => String(i + 1))).map((n, i) => ({
+      n, fundo: n === '21' ? '#F5821F' : 'transparent', cor: i < 7 ? '#50585E' : '#1A1A1A', peso: i < 7 || n === '21' ? 700 : 400
+    }));
+    return {
+      dias,
+      menu: menu.map(([nome, icone, t]) => ({ nome, icone, recuo: t > 1 ? '22px' : '0px', fundo: t === 1 || t === 2 ? '#FFB866' : 'transparent' })),
+      proximos: prox.map(([data, sistema, item, nbr]) => ({ data, sistema, item, origem: nbr ? 'NBR' : 'Criada', borda: nbr ? '#F5C79B' : '#C2C8CE', fundo: nbr ? '#FFF1E4' : '#F1F3F5', cor: nbr ? '#9A4506' : '#3A4349' })),
+      waEdifica: wa(base + ' (cód. ST-EDF)'),
+      waFoto: wa('Olá, vim do site e quero saber mais sobre o Edifica com leitura de água, gás e energia por foto. (cód. ST-EDF)'),
+      waPlano: wa(texto),
+      itensPredio: predio.map(([id, nome]) => {
+        const on = tem.includes(id);
+        return { nome, ligado: on ? 'true' : 'false', borda: on ? '#1A1A1A' : '#AEB5BA', fundo: on ? '#1A1A1A' : '#FFFFFF', cor: on ? '#FFFFFF' : '#1A1A1A',
+          alternar: trava(() => this.setState({ tem: on ? tem.filter((x) => x !== id) : [id].concat(tem) })) };
+      }),
+      totalIndicadas: itens.length + ' indicadas, ' + n + (n === 1 ? ' marcada' : ' marcadas'),
+      lista: todos.map((i) => {
+        const mudou = !i.propria && i.freq !== i.ideal;
+        return {
+          nome: i.nome, sistema: i.sistema, catFundo: cores[i.sistema][0], catCor: cores[i.sistema][1], freq: i.freq, rotulo: 'Periodicidade: ' + i.nome, marcada: i.on ? 'true' : 'false',
+          fundo: i.on ? '#FFF7F0' : '#FFFFFF', caixa: i.on ? '#F5821F' : '#FFFFFF', bordaCaixa: i.on ? '#F5821F' : '#7C858B', visto: i.on ? '#1A1A1A' : 'transparent',
+          nota: i.propria ? 'Atividade criada por você.' : mudou ? 'Você escolheu ' + i.freq.toLowerCase() + '. De acordo com a norma, indicamos ' + i.ideal.toLowerCase() + '.' : 'Periodicidade indicada de acordo com a norma: ' + i.ideal.toLowerCase() + '.',
+          corNota: mudou ? '#9A2A00' : '#50585E',
+          propria: !!i.propria, remover: () => this.setState({ proprias: proprias.filter((p) => p.id !== i.id) }),
+          alternar: trava(() => this.setState({ marca: { ...marca, [i.id]: !i.on } })),
+          mudar: (e) => { const v = e.target.value; trava(() => this.setState({ freq: { ...freq, [i.id]: v } }))(e); }
+        };
+      }),
+      novoNome, novoFreq, criar, criarAberto: criar ? 'true' : 'false', iconeCriar: criar ? 'M3 9h12' : 'M3 9h12M9 3v12',
+      abrirCriar: trava(() => this.setState({ criar: !criar })),
+      popup, popTopo, cNome, cFone, cMail, eNome: falha('nome'), eFone: falha('fone'), eMail: falha('mail'),
+      notaEnvio: livre ? 'Abre o WhatsApp com a sua lista e os seus dados.' : 'Abre o WhatsApp com a sua lista escrita.',
+      digNome: (e) => this.setState({ cNome: e.target.value, erros: { ...erros, nome: '' } }),
+      digMail: (e) => this.setState({ cMail: e.target.value, erros: { ...erros, mail: '' } }),
+      digFone: (e) => {
+        let d = e.target.value.replace(/\D/g, ''); if (d.length > 11 && d.startsWith('55')) d = d.slice(2); d = d.slice(0, 11);
+        const m = d.length > 10 ? 7 : 6;
+        this.setState({ cFone: d.length < 3 ? d : '(' + d.slice(0, 2) + ') ' + d.slice(2, m) + (d.length > m ? '-' + d.slice(m) : ''), erros: { ...erros, fone: '' } });
+      },
+      fecharPopup: () => this.fechar(),
+      teclas: (e) => {
+        if (e.key === 'Escape') { e.preventDefault(); e.stopPropagation(); return this.fechar(); }
+        if (e.key !== 'Tab') return;
+        const f = [...e.currentTarget.querySelectorAll('button,input')], a = document.activeElement, u = f[f.length - 1];
+        if (e.shiftKey && a === f[0]) { e.preventDefault(); u.focus(); } else if (!e.shiftKey && a === u) { e.preventDefault(); f[0].focus(); }
+      },
+      liberar: (e) => {
+        e.preventDefault();
+        const er = {}, d = cFone.replace(/\D/g, '');
+        if (cNome.trim().length < 2) er.nome = 'Escreva o seu nome.';
+        if (d.length < 10) er.fone = 'Escreva o telefone com o DDD.';
+        if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(cMail.trim())) er.mail = 'Confira o e-mail. Exemplo: voce@exemplo.com';
+        const k = Object.keys(er)[0];
+        if (k) { this.setState({ erros: er }); const c = document.getElementById('lib-' + k); if (c) c.focus(); return; }
+        try { if (window.edificaLead) window.edificaLead({ nome: cNome.trim(), telefone: cFone, email: cMail.trim(), plano: ativos.map((i) => i.nome + ' (' + i.freq.toLowerCase() + ')').join('; ') }); } catch (x) {}
+        this.setState({ livre: true, erros: {} });
+        if (this.acao) { this.acao(); this.acao = null; }
+        this.fechar();
+      },
+      digitar: (e) => this.setState({ novoNome: e.target.value }),
+      escolherFreq: (e) => this.setState({ novoFreq: e.target.value }),
+      adicionar: (e) => { e.preventDefault(); const nome = novoNome.trim(); if (nome) incluir(nome, novoFreq); },
+      sugestoes: prontas.filter(([nome]) => !proprias.some((p) => p.nome === nome)).map(([nome, f]) => ({ nome, usar: () => incluir(nome, f) })),
+      resumo: n === 0 ? 'Marque as manutenções que deseja e a sua rotina aparece aqui.' : n === 1 ? '1 atividade escolhida.' : n + ' atividades escolhidas.',
+      rotina: quando.map(([f, q]) => ({ quando: q, itens: ativos.filter((i) => i.freq === f).map((i) => i.nome).join(' · ') })).filter((g) => g.itens)
+    };
+  }
+}
+</script>
+</body>
+</html>
